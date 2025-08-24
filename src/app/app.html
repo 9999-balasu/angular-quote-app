@@ -1,0 +1,11 @@
+<div class="container" [ngStyle]="{'background': backgroundGradient}">
+  <h1 class="title">💡 Quote of the Moment</h1>
+
+  <div class="quote-card" [ngStyle]="{'background-color': quoteBgColor}">
+    <p class="quote">{{ currentQuote }}</p>
+    <div class="buttons">
+      <button (click)="getRandomQuote()">Next Quote</button>
+      <button (click)="copyQuote()">📋 Copy</button>
+    </div>
+  </div>
+</div>
